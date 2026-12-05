@@ -64,3 +64,7 @@ Eigandi staðfesti lokaútgáfu Sigríðar Andersen á Rás 2 sem viðmið fyrir
 ## Viðbætur í myndböndum — 10. nóvember 2026
 
 Eigandi tók fram að hestmerkið, gyllta strikið og annað skraut eigi aðeins að fylgja myndbandi að beiðni. Nafn, titill frá notanda og textun eru heimil. Þessi fyrirmæli fella úr gildi fyrra sjálfgefið val á hestmerki þegar beðið er um ótilgreint flokksmerki og sjálfgefna Story-uppsetningu með hljóðbylgju og litahalla.
+
+## Sjálfgefið útlit myndbanda — 5. desember 2026
+
+Eigandi óskaði þess að engin grafík, merki, titlar, nöfn eða aukatexti fylgdu myndbandi nema notandinn biðji skýrt um það. Þetta fellur úr gildi fyrri heimild til að setja nafn og titil sjálfkrafa. Sjálfgefið er aðeins: 9:16, veed-texti, ræðumaður miðjaður með föstum skurði þar sem hæð upprunamyndarinnar passar í hæð rammans, engin innstækkun, engin höfuð- eða myndefnisrakning í þingmyndböndum og flestar þagnir og hikorð fjarlægð. Þetta leysir af hólmi fyrri „hóflegan skurð“ sem lét ræðumann fylla rammann.

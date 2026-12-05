@@ -36,7 +36,7 @@ Veldu skýrt upphaf, þéttu hik og langar þagnir og textaðu á íslensku.
 Varðveittu samhengi og mikilvæga fyrirvara.
 ```
 
-Sjálfgefið fær stutt ræðubrot lóðrétt 9:16 snið, hóflegan skurð og íslenska textun þar sem orðin lýsast upp í takt við talið. Hestmerki, gyllt strik og annað skraut bætast aðeins við að beiðni. Ef titill á að birtast geturðu gefið hann upp í beiðninni. Ef skjal á að birtast með talinu skaltu láta það fylgja og segja hvaða atriði á að sýna.
+Sjálfgefið fær myndband lóðrétt 9:16 snið og íslenska textun þar sem orðin lýsast upp í takt við talið. Ræðumaður er miðjaður án innstækkunar: hæð upprunamyndarinnar passar í hæð rammans og skurðurinn er fastur, án rakningar. Flestar þagnir og hikorð eru fjarlægð. Grafík, merki, titlar, nöfn og annar texti bætast aðeins við ef þú biður um það. Ef titill á að birtast skaltu gefa hann upp í beiðninni. Ef skjal á að birtast með talinu skaltu láta það fylgja og segja hvaða atriði á að sýna.
 
 ### Auglýsing fyrir fund
 

@@ -4,9 +4,12 @@ Lestu þessa skrá þegar klippa á myndband eða ræðubrot með midflokkurinn-
 
 ## Það sem má bæta við myndband
 
+Sjálfgefin klippa inniheldur aðeins myndefnið og [veed-texta](veed-texti.md) með talinu. Ekkert annað fer inn nema notandinn biðji skýrt um það.
+
+- Bættu aðeins við grafík, merkjum, titlum, nöfnum, nafnaborðum eða öðrum aukatexta ef notandinn biður skýrt um viðkomandi atriði. Almenn beiðni um klippu, ásýnd flokksins, samfélagsmiðlasnið eða Story nægir ekki.
 - Bættu hestmerki eða gylltu láréttu striki aðeins við ef notandinn biður sérstaklega um viðkomandi atriði. Beiðni um hestmerki heimilar ekki strikið og öfugt. Ef beðið er um flokksmerki án þess að tilgreina hvaða merki skaltu spyrja hvaða merki á að nota. Þetta gildir líka þegar merkið eða strikið er hluti af sniðmáti eða spjaldi.
-- Bættu öðru skrauti og innskotum aðeins við að beiðni. Þetta á til dæmis við um önnur merki, slagorð, ramma, hljóðbylgjur, litahalla til skrauts og upphafs- eða lokaspjöld.
-- Setja má nafn og titil sem einfaldan texta. Ef þú ætlar að setja titil skaltu biðja notandann um orðalagið nema hann hafi þegar gefið það upp. Texta má talið samkvæmt reglunum hér að neðan.
+- Sama gildir um önnur merki, slagorð, ramma, hljóðbylgjur, litahalla, upphafs- og lokaspjöld og heimildarinnskot.
+- Ef notandinn biður um titil en gefur ekki orðalagið skaltu spyrja um það áður en titillinn er settur inn.
 
 ## Veldu efni og röð áður en útlitið er fullunnið
 
@@ -26,18 +29,21 @@ Lestu þessa skrá þegar klippa á myndband eða ræðubrot með midflokkurinn-
 
 ## Þéttu talið án þess að eyðileggja hrynjandina
 
-- Fyrir stutt samfélagsmiðlaræðubrot má sjálfgefið stytta langar þagnir, hikhljóð og óviljandi endurtekningar þegar það bætir flæði. Haltu eðlilegum öndunarhléum og setningaskilum. Ekki hraða röddinni sjálfkrafa.
+- Fjarlægðu sjálfgefið flestar þagnir og hikorð, til dæmis „ö“, „uhh“ og „hérna“ eða „sko“ þegar þau bera ekki merkingu. Fjarlægðu líka óviljandi endurtekningar og byrjanir sem ræðumaður hættir við. Haltu stuttum öndunarhléum við setningaskil svo talið hljómi eðlilega. Ekki hraða röddinni.
 - Greindu áherslu frá hiki. Endurtekning eins og „Algjör þvæla. Algjör þvæla.“ getur borið áherslu; hana á ekki að fjarlægja eins og endurtekið „uhh“.
 - Þagnargreining gefur tillögur að klippum. Hún greinir ekki öll hikhljóð og getur ruglað saman lágu tali og þögn. Skoðaðu eða hlustaðu á mörkin áður en þau eru samþykkt; ekki klippa sjálfvirkt allt undir föstum hljóðstyrk.
 - Athugaðu að orðbyrjun, orðendi og merkingarbær þögn haldist. Notaðu mjög stutta hljóðmýkingu við samskeyti ef hún kemur í veg fyrir smelli án þess að éta upp tal.
 
 ## Sjálfgefið útlit ræðubrota
 
-- Notaðu 9:16 fyrir stutt samfélagsmiðlaræðubrot nema annað sé beðið um. Láttu myndefnið fylla rammann, með ræðumann í aðalhlutverki.
-- Veldu hóflegan skurð sem sýnir andlit og efri hluta búks, varðveitir skerpu og leyfir hreyfingar. Skoðaðu alla valda kafla, líka þegar ræðumaður hallar sér eða snýr sér. Stöðugur skurður er góður þegar hann dugar; bættu ekki við sífelldum innstækkunum án ástæðu.
-- Þegar rammi fylgir hreyfingu skaltu meta samfellda hreyfingu yfir klippimörk. Ekki endurstilla skurðarhnit skyndilega við hvert stytt talhlé. Mýktu ferilinn yfir mörk innan sama sjónarhorns og skoðaðu hraða og stefnu beggja vegna. Haus í miðju tryggir ekki góða myndbyggingu; skoðaðu líka augnlínu, hendur, stellingu og fætur í víðari mynd.
-- Greindu stafræna rammafærslu frá raunverulegum myndavélaskiptum. Ekki pönna skurðinum milli ósamstæðra sjónarhorna. Þegar beðið er um mjúk myndskipti skaltu prófa stutta myndmýkingu án þess að færa tal eða texta úr takti; skoðaðu hvort tvöföld andlit eða kyrrstæðir rammar trufli. Ekki gera löng uppleysingarskipti að skyldu.
-- Í titlum, nafnaborðum og grafískum spjöldum sem eru notuð skal láta uppsetninguna útskýra og sleppa óþörfum merkimiðum og skýringartextum, samkvæmt reglu 11 í [umbrotsleiðbeiningunum](layout.md). Nafn og hlutverk ræðumanns þurfa ekki „Ræðumaður:“. Þetta á ekki við um skjátexta tals eða heimildarinnskot, sem halda upprunalegu orðalagi.
+Þegar beðið er um myndband eða klippu er þetta sjálfgefið: 9:16, veed-texti, ræðumaður í miðju án innstækkunar, engin rakning og flestar þagnir og hikorð fjarlægð. Annað fer aðeins inn að beiðni.
+
+- Notaðu 9:16 (1080 × 1920) nema annað sé beðið um.
+- Láttu hæð upprunamyndarinnar passa í hæð 9:16-rammans og skerðu af hliðunum. Ekki stækka meira en það. Ræðumaður á ekki að fylla rammann. Úr 16:9 upptöku er þá tekin ræma í fullri hæð, um 56% af hæðinni á breidd (608 × 1080 px úr 1920 × 1080), og hún stækkuð í 1080 × 1920.
+- Miðjaðu ræðumanninn lárétt með föstum skurði. Skoðaðu alla valda kafla og veldu staðsetningu sem heldur honum í ramma allan tímann, líka þegar hann hallar sér eða snýr sér.
+- Notaðu hvorki höfuð- né myndefnisrakningu (head/subject tracking), sjálfvirka pönnun eða innstækkun. Þetta gildir alltaf um þingmyndbönd. Notaðu hreyfanlegan skurð aðeins ef notandinn biður um hann.
+- Við raunveruleg myndavélaskipti skaltu velja nýjan fastan skurð fyrir hvert sjónarhorn. Ekki pönna skurðinum milli sjónarhorna. Þegar beðið er um mjúk myndskipti skaltu prófa stutta myndmýkingu án þess að færa tal eða texta úr takti; skoðaðu hvort tvöföld andlit eða kyrrstæðir rammar trufli.
+- Í titlum, nafnaborðum og grafískum spjöldum sem notandinn biður um skal láta uppsetninguna útskýra og sleppa óþörfum merkimiðum og skýringartextum, samkvæmt reglu 11 í [umbrotsleiðbeiningunum](layout.md). Nafn og hlutverk ræðumanns þurfa ekki „Ræðumaður:“. Þetta á ekki við um skjátexta tals eða heimildarinnskot, sem halda upprunalegu orðalagi.
 - Textaðu íslenskt tal á íslensku. Sjálfgefinn stíll er **[veed-texti](veed-texti.md)**: Poppins ExtraBold, orð lýsast upp grátt → hvítt í takt við tal. Notaðu yfirleitt eina eða tvær línur, læsilegar á síma og utan svæðis sem viðmót birtingarmiðilsins hylur. Mældu línur með raunverulegu letri.
 - Roboto-textun er aðeins notuð þegar notandi biður sérstaklega um hana: meðfylgjandi Roboto Bold, hvítur texti og skýrar svartar útlínur, án orðbundinnar upplýsingar.
 - Greindu innbrenndan upprunatexta frá yfirlagi sem þú stjórnar. Ekki fela hann með nýjum borða þegar óskað hefur verið eftir minni umgjörð. Veldu skurð eða hreinsun út frá myndefninu; athugaðu sérstaklega hvort hreinsun aflögir eða mýkir andlit, hendur eða föt.
@@ -89,7 +95,8 @@ Notaðu þessa uppsetningu þegar notandinn biður um hana. Hún fylgir samþykk
 
 ## Lokayfirferð
 
-- Farðu yfir öll ný lög og spjöld. Staðfestu að hestmerki, gyllt strik og annað skraut sem notandinn bað ekki um hafi ekki slæðst inn úr sniðmáti.
+- Farðu yfir öll ný lög og spjöld. Staðfestu að engin grafík, merki, titlar, nöfn eða aukatexti sem notandinn bað ekki um hafi slæðst inn, til dæmis úr sniðmáti.
+- Staðfestu að ræðumaður sé í miðju, að myndin sé ekki stækkuð umfram hæð rammans og að skurðurinn hreyfist ekki.
 - Berðu textun saman við talið, sérstaklega nöfn, ártöl, neitanir og óljós orð. Leystu óvissu með endurhlustun eða skýringu frá notanda; umritunarlíkan eitt staðfestir ekki orð.
 - Athugaðu upphaf, öll ný samskeyti, hreyfingar og lok. Hlustaðu á klippimörk þegar hljóðskoðun er tiltæk. Ef hún er ekki tiltæk skaltu tilgreina þá takmörkun í yfirferð og ekki fullyrða að hlustun hafi farið fram.
 - Staðfestu læsileika á síma, íslenska stafi, rétt letur og merki, að ræðumaður haldist í ramma og að mynd, hljóð, textun og innskot séu samstillt.

@@ -58,8 +58,9 @@ Roboto er staðfest aðalletur núverandi vefs: Black/900 í aðalfyrirsögn, Bo
 ## Beiting
 
 - Haltu umbeðnu innihaldi, sniði og umfangi. Bættu aðeins við flokksmerkjum, slagorðum og pólitískum skilaboðum að beiðni.
-- **Í öllum myndböndum:** Notaðu hestmerkið og gyllta lárétta strikið aðeins ef notandinn biður sérstaklega um hvort atriði fyrir sig. Þetta á líka við um hvíta hestinn í dökkbláa hringnum og strikið fyrir ofan hann. Bættu öðru skrauti eða nýjum innskotum aðeins við að beiðni. Almenn beiðni um ásýnd flokksins, merki eða Story-snið nægir ekki til að bæta við hestinum eða strikinu.
-- Í myndbandi má setja nafn og titil myndbandsins sem einfaldan texta. Ef á að setja titil og notandinn hefur ekki gefið hann upp skaltu biðja hann um titilinn áður en hann er settur inn. Textun tals er sjálfgefin fyrir samfélagsmiðlaklippur og ræðubrot.
+- **Í öllum myndböndum:** Engin grafík, merki, titlar, nöfn eða aukatexti nema notandinn biðji skýrt um það. Sjálfgefið er aðeins þetta: 9:16, [veed-texti](references/veed-texti.md), ræðumaður miðjaður með föstum skurði þar sem hæð upprunamyndarinnar passar í hæð rammans (engin innstækkun og engin höfuð- eða myndefnisrakning, sérstaklega ekki í þingmyndböndum) og flestar þagnir og hikorð fjarlægð. Nánar í [myndbandsverkhlutanum](references/video.md#sjálfgefið-útlit-ræðubrota).
+- Hestmerkið og gyllta lárétta strikið fara aðeins inn ef notandinn biður sérstaklega um hvort atriði fyrir sig. Þetta á líka við um hvíta hestinn í dökkbláa hringnum og strikið fyrir ofan hann. Almenn beiðni um ásýnd flokksins, merki eða Story-snið nægir ekki.
+- Ef notandinn biður um titil en gefur ekki orðalagið skaltu spyrja um það áður en titillinn er settur inn.
 - Notaðu upprunaleg SVG eða PNG merki. Varðveittu hlutföll og liti. Ekki endurteikna hestinn, búa til xM með venjulegu letri eða láta myndlíkön endurgera merkin.
 - Notaðu raunverulegar leturskrár og staðfestu íslensku stafina, þar á meðal Þ, þ, Ð, ð, Æ, æ, Ö og ö. Ekki herma eftir Blacker með Georgia eða Roboto með Arial og kalla það fulla samræmingu.
 - Skjöl sem birtast inni í mynd eða myndbandi halda upprunalegu letri og útliti. Merktu umgjörðina, ekki frumheimildina.
