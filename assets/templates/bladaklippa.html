@@ -1,0 +1,184 @@
+<!doctype html><html lang="is"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blaðaklippa · Story</title>
+<style>
+@font-face{font-family:MblCentury;font-weight:400;src:url(https://c.arvakur.is/fonts/mblcentury/MblCentury-Roman.woff) format("woff")}
+@font-face{font-family:MblCentury;font-weight:700;src:url(https://c.arvakur.is/fonts/mblcentury/MblCentury-Bold.woff) format("woff")}
+@font-face{font-family:Franklin;src:local("Franklin Gothic Heavy"),local("FranklinGothic-Heavy"),url("file:///Applications/Microsoft%20Word.app/Contents/Resources/DFonts/Franklin%20Gothic%20Heavy.ttf")}
+@font-face{font-family:Partur;src:url(../fonts/Roboto-Black.ttf)}
+@font-face{font-family:Blacker;src:url("../fonts/Blacker-Pro-Display-Condensed-Regular.otf")}
+*{box-sizing:border-box;margin:0}
+body{background:#494641;overflow:hidden;display:grid;place-items:center;height:100vh}
+main{position:absolute;width:1080px;height:1920px;overflow:hidden;background:#494641;color:#211f1e;font-family:Georgia,serif;transform-origin:center}
+canvas{position:absolute;inset:0;width:1080px;height:1920px}
+header{position:absolute;left:62px;right:62px;top:218px;display:flex;align-items:baseline;justify-content:space-between;color:white;text-shadow:0 2px 8px #0007}
+.source{font:42px Partur;letter-spacing:1px}
+.date{font:48px Blacker,Georgia,serif;color:#dbb765}
+article{position:absolute;inset:0}
+h1{position:absolute;top:368px;left:59px;font:bold 92px/1 MblCentury;letter-spacing:-2.1px;word-spacing:-4.8px;white-space:nowrap;-webkit-text-stroke:1.27px;transform-origin:left center}
+aside{position:absolute;top:517px;left:654px;width:364px}
+.kicker{font:59px/.97 Franklin,Partur;letter-spacing:-1px;transform:scaleX(.84);-webkit-text-stroke:.68px;position:relative;left:-2px;transform-origin:0 0}
+figure{width:364px;height:432px;overflow:hidden;position:relative;margin:16px 0 15px}
+img{position:absolute;height:auto}
+.name{font:54px/.99 MblCentury;letter-spacing:-1.7px;-webkit-text-stroke:.42px;position:relative;top:4px}
+.excerpt{position:absolute;left:62px;top:512px;width:956px;font:73px/93px MblCentury;letter-spacing:-1.65px;-webkit-text-stroke:1.12px}
+mark{background:none;color:inherit}
+</style>
+<main>
+<canvas width="2160" height="3840"></canvas>
+<!-- Breyttu texta og mynd hér. Notaðu <br> fyrir línuskil og <mark> fyrir Sól. -->
+<header><span class="source">MORGUNBLAÐIÐ</span><span class="date">Útgáfudagur</span></header>
+<article>
+<h1>Fyrirsögn greinar</h1>
+<aside>
+  <div class="kicker">Pistill</div>
+  <figure><img src="portrett.jpg" alt="Höfundur"></figure>
+  <div class="name">Nafn<br>höfundar</div>
+</aside>
+<p class="excerpt"><mark>Tilvitnun</mark> <span class="next">Framhald</span></p>
+</article>
+</main>
+<!-- Settu málsgreinar úr sömu grein í bakgrunninn, eina í hverja línu. -->
+<div hidden id="columns"></div>
+<div hidden id="subhead"></div>
+<script>
+const $=s=>document.querySelector(s),main=$('main'),c=$('canvas').getContext('2d');
+function fit(){main.style.transform='scale('+Math.min(innerWidth/1080,innerHeight/1920)+')'}
+
+let seed=42352;
+function rnd(){seed=(1664525*seed+1013904223)>>>0;return seed/4294967296}
+function noise(x,s){let n=Math.floor(x);let f=x-n;let r=t=>{let z=Math.sin(12.9898*t+s*78.233)*43758.545;return (z-Math.floor(z))-.5};return r(n)*(1-f)+r(n+1)*f}
+function newspaper(){
+ const page=document.createElement('canvas'),g=page.getContext('2d')
+ page.width=1480;page.height=2320
+ g.fillStyle='#e6e3d9';g.fillRect(0,0,page.width,page.height)
+ g.translate(740,1160);g.rotate(-.115);g.translate(-540,-960)
+ const paragraphs=$('#columns').textContent.trim().split(/\n+/).map(p=>p.trim()).filter(Boolean)
+ if(!paragraphs.length) paragraphs.push($('.excerpt').innerText.replaceAll('\n',' '))
+ while(paragraphs.length<8) paragraphs.push(...paragraphs)
+ g.fillStyle='#24221e'
+ function column(x,y,w,start,rows,sz,cap=false){
+   let words=paragraphs.slice(start).concat(paragraphs).join(' ').split(' '),idx=0
+   if(cap){g.font='142px MblCentury';g.fillText(words[0][0],x-3,y+sz*2.34);words[0]=words[0].slice(1)}
+   g.font=sz+'px MblCentury'
+   for(let k=0;k<rows;k++){
+    let inset=cap&&k<3?102:0, width=w-inset,ln=[],total=0
+    while(idx<words.length){
+     let word=words[idx],m=g.measureText(word).width
+     if(ln.length && total+m+sz*.19*ln.length>width)break
+     total+=m;ln.push(word);idx++
+    }
+    let p=x+inset
+    for(let t of ln){g.fillText(t,p,y+k*sz*1.14,width);p+=g.measureText(t).width+(width-total)/Math.max(ln.length-1,1)}
+   }
+ }
+ function headline(x,y,txt,sz,w){g.font='bold '+sz+'px MblCentury';g.fillText(txt,x,y,w)}
+ function rule(x,y,w,h=2){g.fillRect(x,y,w,h)}
+ column(-252,-181,389,7,22,30)
+ rule(157,-245,2,855)
+ rule(179,-16,818,4)
+ column(179,29,389,0,17,31,true)
+ column(607,29,390,4,17,31)
+ rule(1017,-213,2,833)
+ column(1037,-160,393,3,21,29)
+ column(-252,565,389,4,25,30)
+ column(1037,536,393,6,27,29)
+ rule(1017,567,2,802)
+ rule(157,599,2,756)
+ column(-316,1471,403,2,21,30)
+ rule(105,1375,2,970)
+ column(126,1470,399,5,22,32)
+ rule(546,1360,2,863)
+ column(569,1435,368,6,10,30)
+ column(979,1435,364,7,10,30)
+ rule(569,1800,774,3)
+ headline(565,1887,$('#subhead').textContent.trim()||$('h1').textContent,73,774)
+ column(569,1938,368,1,9,30)
+ column(979,1938,364,3,9,30)
+ c.save()
+ c.filter='blur(11px)'
+ c.drawImage(page,-200,-200)
+ c.restore()
+ const shadow=c.createLinearGradient(0,0,0,1920)
+ for(let [y,v] of [[0,.18],[115,.33],[230,.68],[320,.71],[1550,.46],[1620,.39],[1750,.18],[1920,.2]])shadow.addColorStop(y/1920,'rgba(28,26,23,'+v+')')
+ c.fillStyle=shadow;c.fillRect(0,0,1080,1920)
+}
+
+function sheet(){
+ c.scale(2,2);newspaper()
+ c.save()
+ c.fillStyle='#ffffff'
+ c.shadowColor='#18151085';c.shadowOffsetX=1;c.shadowOffsetY=15;c.shadowBlur=37;c.fillRect(-100,320,1280,1280)
+ c.shadowColor='#140e0970';c.shadowOffsetY=4;c.shadowBlur=8;c.fillRect(-100,320,1280,1280)
+ c.restore()
+ seed=2880658032 // Sama lögun á strikum við hverja vinnslu.
+}
+
+function swipe(r,i){
+ let x=r.x-main.getBoundingClientRect().x-11,y=r.top-main.getBoundingClientRect().top+5,w=r.width+22,h=r.height-9;
+ c.save();c.translate(x,y);
+ for(let k=0;k<3;k++){
+ let turn=(rnd()-.5)*5,tilt=4+rnd()*5;
+ c.beginPath()
+ for(let j=0;j<=w;j+=2)c.lineTo(j+tilt*(1-j/w),turn*j/w+noise(j/140,i+4)*3+noise(j/15,i)*1.1+rnd()*1.0)
+ for(let j=h;j>0;j-=.8)c.lineTo(w-tilt*(1-j/h)+rnd()*3,h-j+turn)
+ for(let j=w;j>0;j-=2)c.lineTo(j-tilt*j/w,h+turn*j/w+noise(j/160,i+3)*3+noise(j/14,i+20)*1.1+rnd())
+ for(let j=h;j>0;j-=.8)c.lineTo(tilt*(1-j/h)+rnd()*2,j)
+ c.fillStyle=getComputedStyle($('.date')).color;c.fill()
+ }
+ c.restore()
+}
+function placePortrait(){
+ const img=$('figure img'), box=$('figure')
+ const w=box.clientWidth,h=box.clientHeight
+ const cover=Math.max(w/img.naturalWidth,h/img.naturalHeight)
+ const width=Number(img.dataset.width)||Math.ceil(img.naturalWidth*cover)
+ const height=width*img.naturalHeight/img.naturalWidth
+ const x=Number(img.dataset.left??(w-width)/2),y=Number(img.dataset.top??(h-height)/2)
+ if(width>img.naturalWidth) throw Error('Of lítil mynd eftir skurð. Sæktu stærri frumskrá.')
+ if(!Number.isFinite(x+y)||x>0||y>0||x+width<w||y+height<h)
+   throw Error('Skurður ljósmyndar fyllir ekki rammann.')
+ Object.assign(img.style,{width:width+'px',left:x+'px',top:y+'px'})
+}
+
+function checkLayout(){
+ const rect=s=>$(s).getBoundingClientRect()
+ const paper=main.getBoundingClientRect(), author=rect('aside')
+ if(rect('.source').right+16>rect('.date').left) throw Error('Blaðsheiti og dagsetning rekast saman.')
+ if(rect('h1').bottom>Math.min(author.top,rect('.excerpt').top)||$('.name').scrollWidth>author.width)
+   throw Error('Lagaðu fyrirsögn eða nafn höfundar.')
+ const range=document.createRange()
+ range.selectNodeContents($('.excerpt'))
+ for(const line of range.getClientRects()){
+   if(!line.width) continue
+   if(line.bottom>paper.top+1570||line.right>paper.left+1020||
+      (line.top<author.bottom+6&&line.right>author.left-20))
+     throw Error('Lagaðu línuskil. Texti fer út á spássíu eða inn í höfundardálk.')
+ }
+}
+
+// Bíddu eftir window.completeStory áður en PNG er flutt út.
+window.completeStory=(async()=>{
+ await $('img').decode()
+ placePortrait()
+ await document.fonts.ready
+ const missing=[...document.fonts].filter(f=>f.status==='error')
+ if(missing.length) throw Error('Letur vantar: '+missing.map(f=>f.family).join(', '))
+ const title=$('h1'), scale=Math.min(1.04,958/title.offsetWidth)
+ if(scale<.88) throw Error('Aðlagaðu fyrirsögn að breidd blaðsins.')
+ title.style.transform='scaleX('+scale+')'
+ checkLayout()
+ sheet()
+ let i=0
+ for(const part of document.querySelectorAll('mark')){
+   for(const r of part.getClientRects()) if(r.width>0) swipe(r,++i)
+ }
+ fit()
+ window.onresize=fit
+})()
+window.completeStory.catch(error=>{
+ main.replaceChildren(document.createTextNode(error.message))
+ main.style.cssText='padding:130px 65px;background:white;font:46px sans-serif'
+ fit()
+})
+</script></html>

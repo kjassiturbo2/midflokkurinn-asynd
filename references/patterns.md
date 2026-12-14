@@ -70,6 +70,8 @@ Ef ljósmynd vantar skaltu nota andlitsmynd ræðumanns, ljósmynd af staðnum e
 
 ## 5. Tilvitnun
 
+Fyrir tilvitnun auðkennda inni í endurgerðri blaðagrein í Story gildir [blaðaklippusniðið](bladaklippa.md).
+
 **Hvenær:** orð þingmanns úr ræðu eða viðtali.
 
 **Uppbygging:** ljósmynd úr þingsal eða portrett, oft á hægri hluta eða sem bakgrunnur með halla að Nótt · tilvitnun í Blacker, hvítt, með íslenskum gæsalöppum („ … “) og lykilorðum í Sól · stutt strik og nafn í Roboto Black hástöfum, smátt · merki efst, undirskriftarlás neðst eða hvort tveggja.

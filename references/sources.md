@@ -68,3 +68,7 @@ Eigandi tók fram að hestmerkið, gyllta strikið og annað skraut eigi aðeins
 ## Sjálfgefið útlit myndbanda — 5. desember 2026
 
 Eigandi óskaði þess að engin grafík, merki, titlar, nöfn eða aukatexti fylgdu myndbandi nema notandinn biðji skýrt um það. Þetta fellur úr gildi fyrri heimild til að setja nafn og titil sjálfkrafa. Sjálfgefið er aðeins: 9:16, veed-texti, ræðumaður miðjaður með föstum skurði þar sem hæð upprunamyndarinnar passar í hæð rammans, engin innstækkun, engin höfuð- eða myndefnisrakning í þingmyndböndum og flestar þagnir og hikorð fjarlægð. Þetta leysir af hólmi fyrri „hóflegan skurð“ sem lét ræðumann fylla rammann.
+
+## Blaðaklippa í Story — 14. desember 2026
+
+Eigandi valdi áttundu útgáfu af „Bíleigendur látnir borga“ eftir Sigríði Á. Andersen sem fyrirmynd fyrir [blaðaklippur](bladaklippa.md). Sniðið byggist á prentmynd og [vefútgáfu greinarinnar](https://www.mbl.is/mogginn/bladid/grein/1926251/). MblCentury er letur vefútgáfunnar. Franklin Gothic Heavy var valið eftir útliti orðsins „Pistill“ í prentmyndinni. Eigandi óskaði jafnframt eftir almennri gæðareglu fyrir ljósmyndir af þingmönnum. Greinin, portrettið og leturskrár miðilsins fylgja ekki pakkanum.
